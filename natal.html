@@ -1,0 +1,380 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Edição especial de Natal da Kaah Cakes.">
+    <title>Especial de Natal | Kaah Cakes</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="natal.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="christmas-page">
+
+<header class="header">
+    <a href="index.html" class="logo">
+        <span class="natal-logo">
+            Kaah Cakes
+            <small>Confeitaria Artesanal</small>
+        </span>
+    </a>
+
+    <nav class="natal-nav">
+        <a href="index.html">← Página inicial</a>
+        <button class="cart-open" onclick="openCart()">
+            🛍️ Minha sacola
+            <span class="cart-badge" id="cart-count">0</span>
+        </button>
+    </nav>
+</header>
+
+<main>
+
+    <section class="natal-hero">
+        <div class="natal-sparkle">✦ EDIÇÃO ESPECIAL ✦</div>
+        <p class="natal-kicker">UM NATAL MAIS DOCE</p>
+
+        <h1>
+            O encanto do Natal<br>
+            <em>em cada detalhe.</em>
+        </h1>
+
+        <p class="natal-intro">
+            Delícias preparadas com carinho para deixar sua celebração ainda mais especial.
+        </p>
+
+        <a class="natal-cta" href="#colecao">
+            Conheça a coleção ↓
+        </a>
+
+        <span class="natal-decor decor-one">✧</span>
+        <span class="natal-decor decor-two">❄</span>
+    </section>
+
+    <section class="natal-message">
+        <span>♡ FEITO COM AMOR PELA KAAH CAKES ♡</span>
+
+        <h2>
+            Presentes, sobremesas e momentos para compartilhar.
+        </h2>
+
+        <p>
+            Escolha suas delícias natalinas e adicione à sua sacola.
+            Seu pedido será enviado pelo WhatsApp.
+        </p>
+    </section>
+
+    <section class="container natal-container" id="colecao">
+
+        <div class="section-heading">
+            <span>COLEÇÃO DE NATAL</span>
+            <h2>Nossas delícias natalinas</h2>
+            <p>Uma seleção especial para celebrar com muito sabor.</p>
+        </div>
+
+        <div class="products natal-products">
+
+            <!-- PRODUTO 1 -->
+            <article class="card natal-card">
+
+                <div class="img-wrapper">
+                    <img src="c:\users\kenedy\downloads\whatsApp image 2026-12-17 at 18.52.27 (3).jpeg" alt="Torta gelada de limão com brigadeiro">
+                </div>
+
+                <div class="card-content">
+                    <span class="category">TORTA ESPECIAL DE NATAL</span>
+
+                    <h3>Torta banoff 26 cm</h3>
+
+                    <p>
+                        Torta especial para deixar sua mesa de Natal
+                        ainda mais bonita e gostosa.
+                    </p>
+
+                    <strong>R$ 120,00</strong>
+
+                    <button onclick="addToCart('Torta banoff',120,1)">
+                        Adicionar à sacola
+                    </button>
+                </div>
+            </article>
+
+            <!-- PRODUTO 2 -->
+            <article class="card natal-card">
+
+                <div class="img-wrapper">
+                    <img src="c:\users\kenedy\downloads\whatsApp image 2026-12-17 at 21.17.50.jpeg" alt="Torta gelada de limão com brigadeiro">
+                </div>
+
+                <div class="card-content">
+                    <span class="category">ESPECIAL DE NATAL</span>
+
+                    <h3>Torta gelada de limão com brigadeiro 26 cm</h3>
+
+                    <p>
+                        Torta especial para deixar sua mesa de Natal
+                        ainda mais bonita e gostosa.
+                    </p>
+
+                    <strong>R$ 120,00</strong>
+
+                    <button onclick="addToCart('Torta gelada de limão com brigadeiro',120,1)">
+                        Adicionar à sacola
+                    </button>
+                </div>
+            </article>
+            
+            <!-- PRODUTO 3 -->
+            <article class="card natal-card">
+
+                <div class="img-wrapper">
+                    <img src="c:\users\kenedy\downloads\whatsApp image 2026-12-17 at 18.52.26.jpeg" alt="Torta gelada de limão com brigadeiro">
+                </div>
+
+                <div class="card-content">
+                    <span class="category">TORTA BOMBOM ESPECIAL DE NATAL</span>
+
+                    <h3>torta bombom de morango 26cm</h3>
+
+                    <p>
+                        Torta especial para deixar sua mesa de Natal
+                        ainda mais bonita e gostosa.
+                    </p>
+
+                    <strong>R$ 150,00</strong>
+
+                    <button onclick="addToCart('Torta bombom de morango',150,1)">
+                        Adicionar à sacola
+                    </button>
+                </div>
+            </article>
+            
+            <!-- PRODUTO 4 -->
+            <article class="card natal-card">
+
+                <div class="img-wrapper">
+                    <img src="c:\users\kenedy\downloads\whatsApp image 2026-12-17 at 18.52.26 (1).jpeg" alt="Torta gelada de limão com brigadeiro">
+                </div>
+
+                <div class="card-content">
+                    <span class="category">BOLOS DECORADOS ESPECIAIS DE NATAL</span>
+
+                    <h3>bolo de 16 cm baixo </h3>
+
+                    <p>
+                        bolo de 16 cm baixo com aproximadamente 12 fatias(topo simples incluso)
+                    </p>
+
+                    <strong>R$ 60,00</strong>
+
+                    <button onclick="addToCart('bolo 16 cm baixo',60,1)">
+                        Adicionar à sacola
+                    </button>
+                </div>
+            </article>
+            
+            <!-- PRODUTO 5 -->
+            <article class="card natal-card">
+
+                <div class="img-wrapper">
+                    <img src="c:\users\kenedy\downloads\whatsApp image 2026-12-17 at 18.52.25.jpeg" alt="Torta gelada de limão com brigadeiro">
+                </div>
+
+                <div class="card-content">
+                    <span class="category">BOLOS DECORADOS ESPECIAIS DE NATAL</span>
+
+                    <h3>bolo de 20 cm baixo </h3>
+
+                    <p>
+                        bolo de 20 cm baixo com aproximadamente 20 fatias(topo simples incluso)
+                    </p>
+
+                    <strong>R$ 90,00</strong>
+
+                    <button onclick="addToCart('bolo 20 cm baixo',90,1)">
+                        Adicionar à sacola
+                    </button>
+                </div>
+            </article>
+            
+            <!-- PRODUTO 6 -->
+            <article class="card natal-card">
+
+                <div class="img-wrapper">
+                    <img src="c:\users\kenedy\downloads\whatsApp image 2026-12-17 at 18.52.26 (2).jpeg" alt="Torta gelada de limão com brigadeiro">
+                </div>
+
+                <div class="card-content">
+                    <span class="category">BOLOS DECORADOS ESPECIAIS DE NATAL</span>
+
+                    <h3>bolo estilo torta 20 cm</h3>
+
+                    <p>
+                        bolo estilo torta de 20 cm baixo com aproximadamente 20 fatias(topo simples incluso)
+                    </p>
+
+                    <strong>R$ 60,00</strong>
+
+                    <button onclick="addToCart('bolo estilo torta 20 cm',90,1)">
+                        Adicionar à sacola
+                    </button>
+                </div>
+            </article>
+            
+            <!-- PRODUTO 7 -->
+            <article class="card natal-card">
+
+                <div class="img-wrapper">
+                    <img src="c:\users\kenedy\downloads\whatsApp image 2026-12-17 at 18.52.27 (4).jpeg" alt="Torta gelada de limão com brigadeiro">
+                </div>
+
+                <div class="card-content">
+                    <span class="category"> DOCES ESPECIAIS DE NATAL</span>
+
+                    <h3>chocotne trufado </h3>
+
+                    <p>
+                        chocotone trufado brigadeiro, ninho com nutella, ninho com geleia de morango, mousse de morango, doce de leite, brigadeiro com creme de kit kat 
+                    </p>
+
+                    <strong>R$ 65,00</strong>
+
+                    <button onclick="addToCart('chocotone trufado',65,1)">
+                        Adicionar à sacola
+                    </button>
+                </div>
+            </article>
+            
+            <!-- PRODUTO 8 -->
+            <article class="card natal-card">
+
+                <div class="img-wrapper">
+                    <img src="c:\users\kenedy\downloads\whatsApp image 2026-12-17 at 18.52.27 (6).jpeg" alt="Torta gelada de limão com brigadeiro">
+                </div>
+
+                <div class="card-content">
+                    <span class="category">DOCESCESPECIAIS DE NATAL</span>
+
+                    <h3>pudim de leite condensado  </h3>
+
+                    <p>
+                        pudim tradicional 
+                    </p>
+
+                    <strong>R$ 45,00</strong>
+
+                    <button onclick="addToCart('pudim de leite condensado',45,1)">
+                        Adicionar à sacola
+                    </button>
+                </div>
+            </article>
+            
+            
+        </div>
+    </section>
+
+<!-- PROMOÇÕES NATALINAS -->
+<section class="natal-promotions" id="promocoes">
+
+    <div class="promotion-heading">
+        <span>✦ OFERTAS ESPECIAIS ✦</span>
+        <h2>Promoções de Natal</h2>
+        <p>Presentes e delícias especiais para deixar seu Natal ainda mais doce!</p>
+    </div>
+
+    <div class="promotion-grid">
+
+    <!-- PRODUTO 1 -->
+            <article class="card natal-card">
+
+                <div class="img-wrapper">
+                    <img src="c:\users\kenedy\downloads\whatsApp image 2026-12-17 at 22.33.09.jpeg" alt="Torta gelada de limão com brigadeiro">
+                </div>
+
+                <div class="card-content">
+                    <span class="category">COMBO NATALINO </span>
+
+                    <h3>1 bolo de 16 cm baixo + 1 pudim de 1kg + 50 salgados fritos (3 tipos)</h3>
+
+                    <p>
+                        combo natalino bolo 16 cm + pudim tradicional + 50 salgados (3 tipos)
+                    </p>
+
+                    <strong>R$ 155,00</strong>
+
+                    <button onclick="addToCart('combo natalino',155,1)">
+                        Adicionar à sacola
+                    </button>
+                </div>
+            </article>
+            
+    </div>
+
+    <div class="promotion-footer">
+        <span>🎄</span>
+        <p>O Natal fica ainda mais especial com Kaah Cakes!</p>
+    </div>
+
+</section>
+
+</main>
+
+<footer class="footer natal-footer">
+    <h2>Kaah Cakes ♡</h2>
+    <p>Que seu Natal seja doce, iluminado e cheio de amor.</p>
+    <a href="index.html">Voltar para a página principal</a>
+    <span>© 2026 Kaah Cakes Confeitaria. Todos os direitos reservados.</span>
+</footer>
+
+<!-- SACOLA DE COMPRAS -->
+
+<div id="cart-overlay" class="cart-overlay" onclick="closeCart()"></div>
+
+<aside id="shopping-cart" class="shopping-cart">
+
+    <div class="cart-header">
+        <div>
+            <span class="cart-subtitle">SEUS FAVORITOS</span>
+            <h2>Minha sacola ♡</h2>
+        </div>
+
+        <button class="cart-close" onclick="closeCart()">×</button>
+    </div>
+
+    <div id="cart-items" class="cart-items">
+        <p class="cart-empty">Sua sacola está vazia. ♡</p>
+    </div>
+
+    <div class="cart-footer">
+
+        <div class="cart-total">
+            <span>Total do pedido</span>
+            <strong id="cart-total">R$ 0,00</strong>
+        </div>
+
+        <button class="checkout-button" onclick="finishOrder()">
+            Finalizar pedido pelo WhatsApp
+        </button>
+
+        <button class="clear-cart" onclick="clearCart()">
+            Limpar sacola
+        </button>
+
+        <p class="cart-security">
+            ♡ Pedido preparado com carinho pela Kaah Cakes
+        </p>
+
+    </div>
+
+</aside>
+
+<script src="carrinho.js"></script>
+
+</body>
+</html>

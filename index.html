@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<!-- saved from url=(0088)index.html#produtos -->
+<html lang="pt-BR"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kaah Cakes | Confeitaria Artesanal</title>
+
+    <meta name="description" content="Bolos e doces artesanais feitos com amor pela Kaah Cakes.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+    <link href="./Kaah Cakes _ Confeitaria Artesanal_files/css2" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- CABEÇALHO -->
+<header class="header">
+    <a href="index.html#" class="logo">
+        <img src="./Kaah Cakes _ Confeitaria Artesanal_files/WhatsApp Image 2026-12-16 at 18.39.11.jpeg" alt="Kaah Cakes Confeitaria">
+    </a>
+
+    <a class="christmas-link" href="natal.html">🎄 Especial de Natal</a>
+    <button class="cart-open" onclick="openCart()">
+        🛍️ Minha sacola
+        <span class="cart-badge" id="cart-count">0</span>
+    </button>
+</header>
+
+<!-- BANNER PRINCIPAL -->
+<section class="hero">
+    <div class="hero-content">
+        <span class="hero-label">♡ CONFEITARIA ARTESANAL ♡</span>
+
+        <h1>Feito com amor,<br>especial para você!</h1>
+
+        <p>
+            Bolos e doces artesanais preparados com carinho
+            para tornar seus momentos ainda mais especiais.
+        </p>
+
+        <a href="index.html#produtos" class="hero-button">
+            Conheça nossas delícias
+        </a>
+    </div>
+</section>
+
+<!-- APRESENTAÇÃO -->
+<section class="welcome">
+    <span>UM TOQUE DE DOÇURA</span>
+    <h2>Momentos especiais merecem doces especiais</h2>
+    <p>
+        Cada detalhe é preparado com carinho,
+        dedicação e muito amor para você.
+    </p>
+</section>
+
+<!-- PRODUTOS -->
+<main class="container" id="produtos">
+
+    <div class="section-heading">
+        <span>NOSSA VITRINE</span>
+        <h2>Nossas delícias</h2>
+        <p>Escolha suas favoritas e faça seu pedido!</p>
+    </div>
+
+    <div class="products">
+
+        <article class="card">
+            <div class="img-wrapper">
+                <img src="./Kaah Cakes _ Confeitaria Artesanal_files/WhatsApp Image 2026-12-16 at 18.39.12.jpeg" alt="Bolo Festivo 20cm Alto" loading="lazy">
+            </div>
+            <div class="card-content">
+                <span class="category">BOLOS</span>
+                <h3>Bolo Festivo 26cm alto</h3>
+                <p>Bolo alto estruturado com três camadas generosas de recheio.</p>
+                <strong>R$ 160,00</strong>
+                <button onclick="addToCart('Bolo Festivo 20cm Alto',150,1)">
+                    Adicionar à sacola
+                </button>
+            </div>
+        </article>
+        
+        <article class="card">
+            <div class="img-wrapper">
+                <img src="./Kaah Cakes _ Confeitaria Artesanal_files/WhatsApp Image 2026-12-16 at 18.39.11 (3).jpeg" alt="Bolo DE ANDAR(22CM E 15CM)" loading="lazy">
+            </div>
+            <div class="card-content">
+                <span class="category">BOLOS</span>
+                <h3>BOLO DE ANDAR (22CM E 15 CM)</h3>
+                <p>PAPELARIA SIMPLES INCLUSA E PAPELARIA 3D SEPARADA.</p>
+                <strong>R$ 300,00</strong>
+                <button onclick="addToCart('BOLO DE ANDAR 22CM E 15CM',150,1)">
+                    Adicionar à sacola
+                </button>
+            </div>
+        </article>
+        
+        <article class="card">
+            <div class="img-wrapper">
+                <img src="./Kaah Cakes _ Confeitaria Artesanal_files/WhatsApp Image 2026-12-16 at 18.39.11 (2).jpeg" alt="Bolo Festivo 20cm Alto" loading="lazy">
+            </div>
+            <div class="card-content">
+                <span class="category">BOLOS</span>
+                <h3>Bolo BAIXO DE 20 CM</h3>
+                <p>APROXIMADAMENTE 18/20 FATIAS DUAS CAMADAS DE RECHEIO.</p>
+                <strong>R$ 85,00</strong>
+                <button onclick="addToCart('BOLO BAIXO DE 20 CM',150,1)">
+                    Adicionar à sacola
+                </button>
+            </div>
+        </article>
+         <article class="card">
+            <div class="img-wrapper">
+                <img src="./Kaah Cakes _ Confeitaria Artesanal_files/WhatsApp Image 2026-12-16 at 18.39.12 (3).jpeg" alt="Bolo Festivo 20cm Alto" loading="lazy">
+            </div>
+            <div class="card-content">
+                <span class="category">BOLOS</span>
+                <h3>Bolo DE 26CM baixo</h3>
+                <p>3 CAMADAS DE RECHEIO RENDE APROXIMADAMENTE 50 FATIAS.</p>
+                <strong>R$ 260,00</strong>
+                <button onclick="addToCart('BOLO DE 26CM ALTO',150,1)">
+                    Adicionar à sacola
+                </button>
+            </div>
+        </article>
+        
+
+        <article class="card">
+            <div class="img-wrapper">
+                <img src="./kaah Cakes _ confeitaria artesanal_files/whatsApp image 2026-12-16 at 18.39.12.jpeg" alt="Mini Trufas" loading="lazy">
+            </div>
+            <div class="card-content">
+                <span class="category">DOCES</span>
+                <h3>BOLO NO PALITO</h3>
+                <p>BOLO NO PALITO COM PAPELARIA SIMPLES(PEDIDO MINIMO:4 UNIDADES).</p>
+                <strong>R$8,00</strong>
+                <button onclick="addToCart('BOLO NO PALITO',200,1)">
+                    Adicionar à sacola
+                </button>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="img-wrapper">
+                <img src="./kaah Cakes _ confeitaria artesanal_files/whatsApp image 2026-12-16 at 18.39.12 (2).jpeg" alt="Docinhos Gourmet" loading="lazy">
+            </div>
+            <div class="card-content">
+                <span class="category">DOCES</span>
+                <h3>GELADINHO GOURMET</h3>
+                <p>GELADINHO GOURMET PARA COMEMORAÇÕES(PEDIDO MINIMO: 20 UNIDADES).</p>
+                <strong>R$ 2,00</strong>
+                <button onclick="addToCart('Cento de Docinhos Gourmet',2,20)">
+                    Adicionar à sacola
+                </button>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="img-wrapper">
+                <img src="./kaah Cakes _ confeitaria artesanal_files/whatsApp image 2026-12-16 at 18.39.12 (4).jpeg" alt="Docinhos Gourmet" loading="lazy">
+            </div>
+            <div class="card-content">
+                <span class="category">DOCES</span>
+                <h3>CESTA DE CHOCOLATES</h3>
+                <p>CESTA DE CHOCOLATES PARA CASAL.</p>
+                <strong>R$ 150,00</strong>
+                <button onclick="addToCart('Cento de Docinhos Gourmet',150,1)">
+                    Adicionar à sacola
+                </button>
+            </div>
+        </article>
+
+
+        <article class="card">
+            <div class="img-wrapper">
+                <img src="./kaah Cakes _ confeitaria artesanal_files/whatsApp image 2026-12-16 at 18.39.13.jpeg" alt="Cesta de Chocolates" loading="lazy">
+            </div>
+            <div class="card-content">
+                <span class="category">DOCES</span>
+                <h3>DOCES PERSONALIZADOS PARA BATIZADO</h3>
+                <p>DOCES PERSONALIZADOS PARA BATIZADO.</p>
+                <strong>R$ 120,00 </strong>
+                <button onclick="addToCart('DOCES PARA BATIZADO',120,1)">
+                    Adicionar à sacola
+                </button>
+            </div>
+        </article>
+
+       
+        <article class="card">
+            <div class="img-wrapper">
+                <img src="./kaah Cakes _ confeitaria artesanal_files/whatsApp image 2026-12-16 at 18.39.13 (1).jpeg" alt="Doces com Flores" loading="lazy">
+            </div>
+            <div class="card-content">
+                <span class="category">PERSONALIZADOS</span>
+                <h3>CENTO DE DOCES TRADICIONAIS </h3>
+                <p>CENTO DE DOCES TRADICIONAIS (ATE 4 SABORES BEIJINHO, BRIGADEIRO, MORANGUINHO, NINHO, AMENDOIM E CASADINHO).</p>
+                <strong>R$ 100,00</strong>
+                <button onclick="addToCart('Doces para Batizado com Flores',100,1)">
+                    Adicionar à sacola
+                </button>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="img-wrapper">
+                <img src="./kaah Cakes _ confeitaria artesanal_files/whatsApp image 2026-12-16 at 18.39.13 (2).jpeg" alt="Doces Tradicionais" loading="lazy">
+            </div>
+            <div class="card-content">
+                <span class="category">BOLOS</span>
+                <h3>BOLO BAIXO DE 16 CM</h3>
+                <p>BOLO BAIXO DE 16 CM COM DUAS CAMADAS DE RECHEIOS (PAPELARIA SIMPLES INCLUSA, PAPELARIA EM 3D POR FORA).</p>
+                <strong>R$ 60,00</strong>
+                <button onclick="addToCart('Cento de Doces Tradicionais',60,1)">
+                    Adicionar à sacola
+                </button>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="img-wrapper">
+                <img src="./kaah Cakes _ confeitaria artesanal_files/whatsApp image 2026-12-16 at 18.39.13 (3).jpeg" alt="Bolo Baixo 16cm" loading="lazy">
+            </div>
+            <div class="card-content">
+                <span class="category">BOLOS</span>
+                <h3>Bolo ALTO de 20cm</h3>
+                <p>BOLO ALTO DE 20CM 3 CAMADAS DE RECHEIO PAPELARIA SIMPLES INCLUSA.</p>
+                <strong>R$ 150,00</strong>
+                <button onclick="addToCart('BOLO ALTO DE 20cm',150,1)">
+                    Adicionar à sacola
+                </button>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="img-wrapper">
+                <img src="./kaah Cakes _ confeitaria artesanal_files/whatsApp image 2026-12-16 at 18.39.13 (4).jpeg" alt="Brigadeiros Gourmet" loading="lazy">
+            </div>
+            <div class="card-content">
+                <span class="category">DOCES</span>
+                <h3>Cento de Brigadeiros Gourmet</h3>
+                <p>SABORES VARIADOS, COM ATÉ QUATRO TIPOS POR CENTO NINHO COM NUTELLA, OREO COM NUTELLA, TIPO FERRERO ROCHER, CHURROS E BRIGADEIRO COM NINHO COM CIMA MORANGUINHO COM NUTELLA.</p>
+                <strong>R$ 160,00</strong>
+                <button onclick="addToCart('Cento de Brigadeiros Gourmet',160,1)">
+                    Adicionar à sacola
+                </button>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="img-wrapper">
+                <img src="./kaah Cakes _ confeitaria artesanal_files/whatsApp image 2026-12-16 at 18.39.13 (5).jpeg" alt="Caserinho Vulcão" loading="lazy">
+            </div>
+            <div class="card-content">
+                <span class="category">BOLOS</span>
+                <h3>Caserinho Vulcão</h3>
+                <p>Bolo fofinho com cobertura cremosa.</p>
+                <strong>R$ 40,00</strong>
+                <button onclick="addToCart('Caserinho Vulcão',40,1)">
+                    Adicionar à sacola
+                </button>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="img-wrapper">
+                <img src="./kaah Cakes _ confeitaria artesanal_files/whatsApp image 2026-12-16 at 18.39.14.jpeg" alt="Copinhos Trufados" loading="lazy">
+            </div>
+            <div class="card-content">
+                <span class="category">DOCES</span>
+                <h3>CENTO DE MINI TRUFAS</h3>
+                <p>CENTO DE MINI TRUFAS.</p>
+                <strong>R$ 200,00</strong>
+                <button onclick="addToCart('Cento de Copinhos Trufados',200,1)">
+                    Adicionar à sacola
+                </button>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="img-wrapper">
+                <img src="./kaah Cakes _ confeitaria artesanal_files/whatsApp image 2026-12-16 at 18.39.14 (1).jpeg" alt="Alfajor no Palito" loading="lazy">
+            </div>
+            <div class="card-content">
+                <span class="category">DOCES</span>
+                <h3>CENTRO DE COPINHOS TRUFADOS </h3>
+                <p>CENTRO DE COPINHOS TRUFADOS .</p>
+                <strong>R$ 250</strong>
+                <button onclick="addToCart('Alfajor no Palito',250,1)">
+                    Adicionar 100 unidades
+                </button>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="img-wrapper">
+                <img src="./Kaah Cakes _ Confeitaria Artesanal_files/WhatsApp Image 2026-12-16 at 18.39.14 (4).jpeg" alt="Cupcake" loading="lazy">
+            </div>
+            <div class="card-content">
+                <span class="category">DOCES</span>
+                <h3>Cupcake</h3>
+                <p>Cupcakes decorados para festas e comemorações.</p>
+                <strong>R$ 5,00 / unidade</strong>
+                <button onclick="addToCart('Cupcake',5,5)">
+                    Adicionar 5 unidades
+                </button>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="img-wrapper">
+                <img src="./kaah Cakes _ confeitaria artesanal_files/whatsApp image 2026-12-16 at 18.39.15.jpeg" alt="Maçã do Amor" loading="lazy">
+            </div>
+            <div class="card-content">
+                <span class="category">DOCES</span>
+                <h3>Maçã do Amor</h3>
+                <p>Maçã coberta com açúcar caramelizado.</p>
+                <strong>R$ 5,00 / unidade</strong>
+                <button onclick="addToCart('Maçã do Amor',5,8)">
+                    Adicionar 8 unidades
+                </button>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="img-wrapper">
+                <img src="./kaah Cakes _ confeitaria artesanal_files/whatsApp image 2026-12-16 at 18.39.14 (2).jpeg" alt="Maçã do Amor" loading="lazy">
+            </div>
+            <div class="card-content">
+                <span class="category">DOCES</span>
+                <h3>ALFAJOR NO PALITO</h3>
+                <p>ALFAJOR NO PALITO PAPELARIA 3D </p>
+                <strong>R$ 7,00 / unidade</strong>
+                <button onclick="addToCart('Maçã do Amor',7,4)">
+                    Adicionar 4 unidades
+                </button>
+            </div>
+        </article>
+        
+    </div>
+</main>
+
+<!-- RODAPÉ -->
+<footer class="footer">
+    <h2>Kaah Cakes ♡</h2>
+    <p>Feito com amor para adoçar seus melhores momentos.</p>
+    <span>© 2026 Kaah Cakes Confeitaria. Todos os direitos reservados.</span>
+</footer>
+
+<!-- FUNDO DA SACOLA -->
+<div id="cart-overlay" class="cart-overlay" onclick="closeCart()"></div>
+
+<!-- SACOLA -->
+<aside id="shopping-cart" class="shopping-cart">
+
+    <div class="cart-header">
+        <div>
+            <span class="cart-subtitle">SEUS FAVORITOS</span>
+            <h2>Minha sacola ♡</h2>
+        </div>
+
+        <button class="cart-close" onclick="closeCart()">×</button>
+    </div>
+
+    <div id="cart-items" class="cart-items"><p class="cart-empty">Sua sacola está vazia. ♡</p></div>
+
+    <div class="cart-footer">
+
+        <div class="cart-total">
+            <span>Total do pedido</span>
+            <strong id="cart-total">R$&nbsp;0,00</strong>
+        </div>
+
+        <button class="checkout-button" onclick="finishOrder()">
+            Finalizar pedido pelo WhatsApp
+        </button>
+
+        <button class="clear-cart" onclick="clearCart()">
+            Limpar sacola
+        </button>
+
+        <p class="cart-security">♡ Pedido preparado com carinho pela Kaah Cakes</p>
+    </div>
+
+</aside>
+
+<script src="carrinho.js"></script>
+
+
+
+</body></html>

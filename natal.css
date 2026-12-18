@@ -1,0 +1,789 @@
+
+/* =========================================
+   KAAH CAKES - EDIÇÃO ESPECIAL DE NATAL
+========================================= */
+
+:root {
+    --christmas-green: #174b35;
+    --christmas-dark: #103526;
+    --christmas-red: #a8323e;
+    --christmas-gold: #c9a45c;
+    --christmas-cream: #fffaf1;
+    --christmas-text: #68594e;
+}
+
+.christmas-page {
+    background: var(--christmas-cream);
+    color: var(--christmas-text);
+}
+
+/* CABEÇALHO */
+
+.christmas-page .header {
+    background: #fffdf8;
+    border-bottom: 1px solid #e9ddc9;
+    box-shadow: 0 3px 15px #173e2e0b;
+}
+
+.natal-logo {
+    color: var(--christmas-green);
+    font: 700 27px 'Playfair Display', serif;
+    line-height: 1;
+}
+
+.natal-logo small {
+    display: block;
+    margin-top: 6px;
+    color: #a17d55;
+    font: 10px 'DM Sans', sans-serif;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.natal-nav {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.natal-nav > a {
+    color: var(--christmas-green);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.natal-nav > a:hover {
+    color: var(--christmas-red);
+}
+
+.christmas-page .cart-open {
+    background: var(--christmas-red);
+    color: white;
+    border-radius: 25px;
+    box-shadow: 0 5px 15px #a8323e25;
+}
+
+.christmas-page .cart-open:hover {
+    background: #852632;
+    transform: translateY(-2px);
+}
+
+.christmas-page .cart-badge {
+    color: var(--christmas-red);
+}
+
+/* =========================================
+   BANNER NATALINO
+========================================= */
+
+.natal-hero {
+    min-height: 510px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 75px 7%;
+    color: #fffaf0;
+
+    background:
+        radial-gradient(circle at 10% 20%, #ffffff18 0 2px, transparent 3px),
+        radial-gradient(circle at 85% 30%, #ffffff20 0 2px, transparent 3px),
+        radial-gradient(circle at 70% 85%, #ffffff15 0 3px, transparent 4px),
+        linear-gradient(135deg, #103526, #1b6544 55%, #103526);
+}
+
+.natal-hero:before,
+.natal-hero:after {
+    content: "✦  ❄  ✧  ❄  ✦";
+    position: absolute;
+    color: #e7d2a2;
+    letter-spacing: 18px;
+    opacity: .65;
+    font-size: 20px;
+}
+
+.natal-hero:before {
+    top: 35px;
+    left: 5%;
+}
+
+.natal-hero:after {
+    bottom: 35px;
+    right: 5%;
+}
+
+.natal-sparkle,
+.natal-kicker {
+    color: #e7d2a2;
+    letter-spacing: 4px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.natal-kicker {
+    margin-top: 27px;
+}
+
+.natal-hero h1 {
+    margin: 18px 0;
+    font: 600 clamp(42px, 6vw, 72px)/1.08 'Playfair Display', serif;
+    color: #fffaf0;
+}
+
+.natal-hero h1 em {
+    color: #f0d9a5;
+    font-weight: 600;
+}
+
+.natal-intro {
+    max-width: 520px;
+    line-height: 1.8;
+    color: #f5eee2;
+    font-size: 15px;
+}
+
+.natal-cta {
+    margin-top: 28px;
+    padding: 14px 27px;
+    border: 1px solid #e7d2a2;
+    border-radius: 30px;
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.natal-cta:hover {
+    background: #e7d2a2;
+    color: #173e2e;
+    transform: translateY(-3px);
+}
+
+.natal-decor {
+    position: absolute;
+    color: #e7d2a2;
+    font-size: 55px;
+    opacity: .7;
+}
+
+.decor-one {
+    left: 12%;
+    top: 38%;
+}
+
+.decor-two {
+    right: 13%;
+    bottom: 28%;
+}
+
+/* =========================================
+   MENSAGEM DE NATAL
+========================================= */
+
+.natal-message {
+    text-align: center;
+    padding: 65px 20px 25px;
+    background:
+        radial-gradient(circle at 10% 20%, #c9a45c12 0 2px, transparent 3px),
+        var(--christmas-cream);
+}
+
+.natal-message > span {
+    color: var(--christmas-red);
+    letter-spacing: 3px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.natal-message h2 {
+    max-width: 720px;
+    margin: 16px auto;
+    color: var(--christmas-green);
+    font: 600 clamp(24px, 4vw, 35px) 'Playfair Display', serif;
+}
+
+.natal-message p {
+    color: #89796b;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* =========================================
+   VITRINE - 3 PRODUTOS POR LINHA
+========================================= */
+
+.natal-container {
+    padding: 65px 20px;
+    max-width: 1300px;
+    margin: auto;
+}
+
+.natal-container .section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.natal-container .section-heading > span {
+    color: var(--christmas-red);
+    letter-spacing: 3px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.natal-container .section-heading h2 {
+    color: var(--christmas-green);
+    font: 600 clamp(27px, 4vw, 38px) 'Playfair Display', serif;
+    margin: 12px 0;
+}
+
+.natal-container .section-heading p {
+    color: #89796b;
+    font-size: 14px;
+}
+
+/* GRADE */
+
+.christmas-page .products.natal-products {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 28px;
+    max-width: 1200px;
+    width: 100%;
+    margin: 35px auto;
+    align-items: stretch;
+}
+
+/* =========================================
+   CARTÕES DOS PRODUTOS
+========================================= */
+
+.christmas-page .natal-card {
+    background: #fffefa;
+    border: 1px solid #e8d9bf;
+    border-radius: 16px;
+    overflow: hidden;
+    min-width: 0;
+    width: 100%;
+    box-shadow: 0 7px 22px #173e2e0c;
+    transition: transform .3s, box-shadow .3s;
+}
+
+.christmas-page .natal-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 13px 28px #173e2e18;
+    border-color: #c9a45c;
+}
+
+/* TERCEIRO PRODUTO COM A MESMA LARGURA */
+
+.christmas-page .natal-card:nth-child(3) {
+    grid-column: auto;
+    width: 100%;
+    max-width: none;
+    justify-self: stretch;
+}
+
+/* IMAGENS */
+
+.natal-card .img-wrapper {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+    background: #f4eadb;
+}
+
+.natal-card .img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform .5s;
+}
+
+.natal-card:hover .img-wrapper img {
+    transform: scale(1.05);
+}
+
+.natal-product-art {
+    height: 250px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    font-size: 85px;
+}
+
+.natal-product-art span {
+    position: absolute;
+    right: 20%;
+    top: 18%;
+    color: #fff0c6;
+    font-size: 30px;
+}
+
+.art-one {
+    background: linear-gradient(135deg, #f5e6ce, #d9b68d);
+}
+
+.art-two {
+    background: linear-gradient(135deg, #f7e5d9, #d7a9a0);
+}
+
+.art-three {
+    background: linear-gradient(135deg, #e4eddc, #a9c2a7);
+}
+
+/* CONTEÚDO DOS CARTÕES */
+
+.natal-card .card-content {
+    padding: 23px;
+}
+
+.natal-card .category {
+    color: var(--christmas-red);
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.natal-card h3 {
+    color: var(--christmas-green);
+    font: 600 21px 'Playfair Display', serif;
+    margin: 12px 0;
+    line-height: 1.35;
+}
+
+.natal-card .card-content p {
+    color: #89796b;
+    font-size: 13px;
+    line-height: 1.8;
+    min-height: 65px;
+}
+
+.natal-card .card-content > strong {
+    display: block;
+    color: var(--christmas-red);
+    font-size: 23px;
+    margin: 17px 0;
+}
+
+.natal-card .card-content > strong small {
+    display: block;
+    margin-top: 4px;
+    color: #9b7860;
+    font-size: 10px;
+    font-weight: 500;
+}
+
+/* BOTÃO DE ADICIONAR */
+
+.christmas-page .natal-card button {
+    display: block;
+    width: 100%;
+    background: var(--christmas-green);
+    color: white;
+    border: none;
+    padding: 15px 10px;
+    font-size: 13px;
+    font-weight: 700;
+    border-radius: 10px;
+    min-height: 48px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.christmas-page .natal-card button:hover {
+    background: var(--christmas-red);
+    box-shadow: 0 5px 15px #a8323e30;
+}
+
+/* AVISO */
+
+.natal-note {
+    margin-top: 30px;
+    text-align: center;
+    color: #8e7b6d;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+/* =========================================
+   RODAPÉ
+========================================= */
+
+.natal-footer {
+    background:
+        radial-gradient(circle at 15% 20%, #ffffff10 0 2px, transparent 3px),
+        linear-gradient(135deg, #103526, #174b35);
+    border-top: 4px solid var(--christmas-gold);
+    text-align: center;
+}
+
+.natal-footer h2 {
+    color: #f0d9a5;
+    font: 700 30px 'Playfair Display', serif;
+}
+
+.natal-footer p,
+.natal-footer span {
+    color: #fff5e6;
+}
+
+.natal-footer a {
+    display: inline-block;
+    margin: 15px 0 22px;
+    color: #f0d9a5;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.natal-footer a:hover {
+    color: white;
+}
+
+/* =========================================
+   SACOLA
+========================================= */
+
+.christmas-page .cart-subtitle,
+.christmas-page .cart-total strong {
+    color: var(--christmas-red);
+}
+
+.christmas-page .cart-close {
+    background: #f8ece5;
+    color: var(--christmas-red);
+}
+
+.christmas-page .checkout-button {
+    background: var(--christmas-green);
+}
+
+.christmas-page .checkout-button:hover {
+    background: var(--christmas-red);
+}
+
+.christmas-page .clear-cart {
+    color: var(--christmas-green);
+    border-color: #e5d9c9;
+}
+
+/* =========================================
+   TABLETS
+========================================= */
+
+@media (max-width: 900px) {
+    .christmas-page .products.natal-products {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 22px;
+    }
+
+    .natal-card .card-content {
+        padding: 18px;
+    }
+}
+
+/* =========================================
+   CELULARES
+========================================= */
+
+@media (max-width: 550px) {
+    .christmas-page .products.natal-products {
+        grid-template-columns: 1fr !important;
+        max-width: 420px;
+        gap: 25px;
+    }
+
+    .natal-nav {
+        gap: 9px;
+    }
+
+    .natal-nav > a {
+        font-size: 11px;
+    }
+
+    .natal-logo {
+        font-size: 21px;
+    }
+
+    .natal-hero {
+        min-height: 420px;
+        padding: 60px 6%;
+    }
+
+    .natal-hero h1 {
+        font-size: 42px;
+    }
+
+    .natal-message {
+        padding-top: 42px;
+    }
+
+    .natal-container {
+        padding: 45px 5%;
+    }
+
+    .natal-card .img-wrapper,
+    .natal-product-art {
+        height: 220px;
+    }
+
+    .natal-card .card-content {
+        padding: 20px;
+    }
+
+    .natal-card h3 {
+        font-size: 21px;
+    }
+}
+
+/* =========================================
+   PROMOÇÕES NATALINAS
+========================================= */
+
+.natal-promotions {
+    position: relative;
+    padding: 75px 5%;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 10% 20%, #ffffff12 0 2px, transparent 3px),
+        radial-gradient(circle at 90% 80%, #ffffff12 0 2px, transparent 3px),
+        linear-gradient(135deg, #103526, #1b6042 55%, #103526);
+}
+
+.promotion-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.promotion-heading > span {
+    color: #e7d2a2;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.promotion-heading h2 {
+    color: #fff8e9;
+    font: 600 clamp(30px, 4vw, 43px) 'Playfair Display', serif;
+    margin: 15px 0;
+}
+
+.promotion-heading p {
+    color: #e8dfcf;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.promotion-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+    max-width: 1200px;
+    margin: auto;
+    align-items: stretch;
+}
+
+.promotion-card {
+    background: #fffdf8;
+    border: 1px solid #d7bd85;
+    border-radius: 16px;
+    overflow: hidden;
+    min-width: 0;
+    box-shadow: 0 10px 25px #00000020;
+    transition: .3s;
+}
+
+.promotion-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 30px #00000035;
+}
+
+.promotion-image {
+    height: 230px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 85px;
+}
+
+.promotion-one {
+    background: linear-gradient(135deg, #f4e5cc, #d7b48a);
+}
+
+.promotion-two {
+    background: linear-gradient(135deg, #f6dfdf, #d6a6a6);
+}
+
+.promotion-three {
+    background: linear-gradient(135deg, #e4eddc, #a9c2a7);
+}
+
+.discount-tag {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    padding: 9px 12px;
+    border-radius: 5px;
+    background: #a8323e;
+    color: white;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.promotion-content {
+    padding: 24px;
+}
+
+.promotion-category {
+    color: #a8323e;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.promotion-content h3 {
+    color: #174b35;
+    font: 600 22px 'Playfair Display', serif;
+    margin: 12px 0;
+}
+
+.promotion-content p {
+    min-height: 55px;
+    color: #89796b;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.promotion-price {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin: 18px 0;
+}
+
+.promotion-price del {
+    color: #9b8b7c;
+    font-size: 13px;
+}
+
+.promotion-price strong {
+    color: #a8323e;
+    font-size: 25px;
+}
+
+.promotion-content button {
+    width: 100%;
+    padding: 15px 10px;
+    border: none;
+    border-radius: 10px;
+    background: #a8323e;
+    color: white;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.promotion-content button:hover {
+    background: #174b35;
+    transform: translateY(-2px);
+}
+
+.promotion-footer {
+    text-align: center;
+    margin-top: 45px;
+    color: #f0d9a5;
+}
+
+.promotion-footer span {
+    font-size: 30px;
+}
+
+.promotion-footer p {
+    font: 600 20px 'Playfair Display', serif;
+}
+
+/* TABLETS */
+
+@media (max-width: 900px) {
+    .promotion-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* CELULARES */
+
+@media (max-width: 550px) {
+    .natal-promotions {
+        padding: 55px 5%;
+    }
+
+    .promotion-grid {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+    }
+
+    .promotion-image {
+        height: 210px;
+    }
+
+    .promotion-content {
+        padding: 20px;
+    }
+}
+/* FUNDO DIFERENTE PARA A SEÇÃO FINAL */
+.natal-container {
+    background: #fff8ed;
+    padding: 50px 20px;
+}
+
+/* PROMOÇÕES DE NATAL */
+.natal-promotions {
+    background: linear-gradient(135deg, #7b1717, #a92727);
+    padding: 60px 20px;
+    margin-top: 0;
+    color: #fff;
+    border-top: 5px solid #d4af37;
+}
+
+/* TÍTULO DAS PROMOÇÕES */
+.natal-promotions h2 {
+    color: #f8df9b;
+    text-align: center;
+}
+
+/* TEXTO DOS CARDS */
+.natal-promotions .promotion-card {
+    background: #fff8ed;
+    color: #3b2418;
+    border: 2px solid #d4af37;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+/* PREÇO PROMOCIONAL */
+.natal-promotions .new-price {
+    color: #a51f1f;
+    font-weight: bold;
+}
+
+/* BOTÕES */
+.natal-promotions button {
+    background: #176b3a;
+    color: white;
+    border: none;
+}
+
+.natal-promotions button:hover {
+    background: #0e4d29;
+}
